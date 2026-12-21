@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ocolash.github.io/sitemap.xml
+Sitemap: https://cowollash.github.io/sitemap.xml
